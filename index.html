@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Counter Component</title>
+</head>
+
+<body>
+  <web-counter counter-min="0" counter-max="5" counter-value="0">
+    <web-counter-decrement>減</web-counter-decrement>
+    <web-counter-value>
+      <input type="text">
+    </web-counter-value>
+    <web-counter-increment>加</web-counter-increment>
+  </web-counter>
+
+  <hr>
+
+  <web-counter counter-min="0" counter-max="10">
+    <web-counter-decrement>-</web-counter-decrement>
+    <web-counter-value>10</web-counter-value>
+    <web-counter-increment>+</web-counter-increment>
+  </web-counter>
+
+  <script type="module" nonce="crypto">
+    import './dist/index.js';
+    
+    // 監聽自定義事件
+    document.addEventListener('web-counter:decrement', (e) => {
+      console.log('web-counter:decrement detail:', e.detail);
+    });
+
+    document.addEventListener('web-counter:increment', (e) => {
+      console.log('web-counter:increment detail:', e.detail);
+    });
+
+    document.addEventListener('web-counter:input', (e) => {
+      console.log('web-counter:input detail:', e.detail);
+    });
+
+    document.addEventListener('web-counter:change', (e) => {
+      console.log('web-counter:change detail:', e.detail);
+    });
+
+    document.addEventListener('web-counter:kill', (e) => {
+      console.log('web-counter:kill detail:', e.detail);
+    });
+  </script>
+</body>
+
+</html>

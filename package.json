@@ -1,0 +1,40 @@
+{
+  "name": "@umon752/web-counter",
+  "version": "1.0.0",
+  "description": "A customizable Web Component for counter functionality with increment, decrement, and value display features",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  },
+  "keywords": [
+    "web-components",
+    "counter",
+    "custom-element",
+    "increment",
+    "decrement",
+    "typescript"
+  ],
+  "author": "YI CHIEH <umon752@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/umon752/web-counter"
+  },
+  "bugs": {
+    "url": "https://github.com/umon752/web-counter/issues"
+  },
+  "homepage": "https://github.com/umon752/web-counter#readme"
+}
